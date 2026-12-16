@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ExamplesShmoninAS>
+  <SumCaseShmoninAS>
+    <FirstShmoninAS>16</FirstShmoninAS>
+    <SecondShmoninAS>8</SecondShmoninAS>
+    <ExpectedShmoninAS>24</ExpectedShmoninAS>
+  </SumCaseShmoninAS>
+  <SumCaseShmoninAS>
+    <FirstShmoninAS>-13</FirstShmoninAS>
+    <SecondShmoninAS>6</SecondShmoninAS>
+    <ExpectedShmoninAS>-7</ExpectedShmoninAS>
+  </SumCaseShmoninAS>
+  <SumCaseShmoninAS>
+    <FirstShmoninAS>42</FirstShmoninAS>
+    <SecondShmoninAS>0</SecondShmoninAS>
+    <ExpectedShmoninAS>42</ExpectedShmoninAS>
+  </SumCaseShmoninAS>
+  <SumCaseShmoninAS>
+    <FirstShmoninAS>16</FirstShmoninAS>
+    <SecondShmoninAS>-8</SecondShmoninAS>
+    <ExpectedShmoninAS>8</ExpectedShmoninAS>
+  </SumCaseShmoninAS>
+  <SumCaseShmoninAS>
+    <FirstShmoninAS>-13</FirstShmoninAS>
+    <SecondShmoninAS>-6</SecondShmoninAS>
+    <ExpectedShmoninAS>-19</ExpectedShmoninAS>
+  </SumCaseShmoninAS>
+</ExamplesShmoninAS>
