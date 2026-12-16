@@ -1,0 +1,54 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28701.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankShmoninAS", "01_BankShmoninAS\BankShmoninAS\BankShmoninAS.csproj", "{322D6534-65A9-5A19-AF82-2595CCC6FDD6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankTestsShmoninAS", "01_BankShmoninAS\BankTestsShmoninAS\BankTestsShmoninAS.csproj", "{B086A447-E9F9-5C3C-8653-CD5DA6CE6852}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankDbShmoninAS", "02_MyBankShmoninAS\BankDbShmoninAS\BankDbShmoninAS.csproj", "{333A5B82-A556-58F5-8658-B362039DBA4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankDbTestsShmoninAS", "02_MyBankShmoninAS\BankDbTestsShmoninAS\BankDbTestsShmoninAS.csproj", "{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleWpfAppShmoninAS", "03_SimpleWpfAppShmoninAS\SimpleWpfAppShmoninAS\SimpleWpfAppShmoninAS.csproj", "{AE2B7F3C-E35E-52FD-AA07-A729554DC03E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfUiTestsShmoninAS", "03_SimpleWpfAppShmoninAS\WpfUiTestsShmoninAS\WpfUiTestsShmoninAS.csproj", "{A5A4466F-3D86-5AC9-9D4A-96010A869F5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculatorUiTestsShmoninAS", "04_DataDrivenUiShmoninAS\CalculatorUiTestsShmoninAS\CalculatorUiTestsShmoninAS.csproj", "{45F7B147-3B78-59E7-A738-7CCF8BBB8823}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{322D6534-65A9-5A19-AF82-2595CCC6FDD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{322D6534-65A9-5A19-AF82-2595CCC6FDD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{322D6534-65A9-5A19-AF82-2595CCC6FDD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{322D6534-65A9-5A19-AF82-2595CCC6FDD6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B086A447-E9F9-5C3C-8653-CD5DA6CE6852}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B086A447-E9F9-5C3C-8653-CD5DA6CE6852}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B086A447-E9F9-5C3C-8653-CD5DA6CE6852}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B086A447-E9F9-5C3C-8653-CD5DA6CE6852}.Release|Any CPU.Build.0 = Release|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE2B7F3C-E35E-52FD-AA07-A729554DC03E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE2B7F3C-E35E-52FD-AA07-A729554DC03E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE2B7F3C-E35E-52FD-AA07-A729554DC03E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE2B7F3C-E35E-52FD-AA07-A729554DC03E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5A4466F-3D86-5AC9-9D4A-96010A869F5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5A4466F-3D86-5AC9-9D4A-96010A869F5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5A4466F-3D86-5AC9-9D4A-96010A869F5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5A4466F-3D86-5AC9-9D4A-96010A869F5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45F7B147-3B78-59E7-A738-7CCF8BBB8823}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45F7B147-3B78-59E7-A738-7CCF8BBB8823}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45F7B147-3B78-59E7-A738-7CCF8BBB8823}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45F7B147-3B78-59E7-A738-7CCF8BBB8823}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
