@@ -1,0 +1,24 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28701.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankDbShmoninAS", "BankDbShmoninAS\BankDbShmoninAS.csproj", "{333A5B82-A556-58F5-8658-B362039DBA4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankDbTestsShmoninAS", "BankDbTestsShmoninAS\BankDbTestsShmoninAS.csproj", "{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{333A5B82-A556-58F5-8658-B362039DBA4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4679713-45B8-5AF4-88AA-A51DEFFB83C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
